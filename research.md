@@ -95,7 +95,7 @@ This paper examines the labor market integration of Venezuelan migrants in Colom
 ## Publications
 
 <div class="paper">
-<strong>1. <a href="https://ludelgad.github.io/files/Hard_Discount_Stores.pdf">Retail Expansion in Developing Countries: Evidence from Hard Discount Stores</a></strong>
+<strong>1. <a href="https://doi.org/10.1016/j.jdeveco.2026.103955">Retail Expansion in Developing Countries: Evidence from Hard Discount Stores</a></strong>
 <p class="authors">with Andrés Calderón &amp; <a href="https://sites.google.com/view/andrea-otero-cortes/home">Andrea Otero-Cortés</a></p>
 <div class="tags">
   <span class="tag tag-status"><strong><em>Journal of Development Economics</em></strong> (2026), <em>Accepted</em>. </span>
